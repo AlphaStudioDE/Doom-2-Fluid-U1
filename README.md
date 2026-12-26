@@ -4,6 +4,14 @@ Once the first Doom was running on the U1, I wanted the sequel to have its own p
 
 **[Download Doom II for Fluid U1](https://github.com/AlphaStudioDE/Doom-2-Fluid-U1/releases/tag/v0.1.0-lab)**
 
+## Using the portable Fluid Games launcher
+
+On a compatible development build, open **Fluid Labs → Games → Add game**, select **Doom-II**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
+
+Place doom2.wad or DOOM2.WAD next to the manifest. Keep the original `fluid-game.json` and runtime files together. If the folder is missing from Games, check that your Fluid build includes the matching **v0.1.0-lab** profile. Editing the manifest or mixing files from different releases can prevent launch.
+
+**Tested on a Snapmaker U1** — Freedoom Phase 2 supplied the test data. The retail WAD still needs a separate check. We launched the adapter directly from internal test storage with sound muted and verified Fluid returned after a timed stop. USB selection from the touchscreen and normal controller exit remain to be checked on the integrated build.
+
 ## Play from a USB drive
 
 1. Extract the ZIP and copy the **`Doom-II`** folder to the root of your flash drive.
