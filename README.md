@@ -4,6 +4,8 @@ Once the first Doom was running on the U1, I wanted the sequel to have its own p
 
 **[Download Doom II for Fluid U1](https://github.com/AlphaStudioDE/Doom-2-Fluid-U1/releases/tag/v0.1.0-lab)**
 
+**[USB package · v0.1.0-lab](https://github.com/AlphaStudioDE/Doom-2-Fluid-U1/releases/download/v0.1.0-lab/Doom-2-Fluid-U1-v0.1.0-lab.zip)** · [Verify the download and check compatibility](LAUNCH-CHECK.md)
+
 ## Using the portable Fluid Games launcher
 
 On a compatible development build, open **Fluid Labs → Games → Add game**, select **Doom-II**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
