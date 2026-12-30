@@ -1,27 +1,30 @@
-# Doom 2 Fluid U1
+# Doom 2 FluidU1
 
-Once the first Doom was running on the U1, I wanted the sequel to have its own place in Fluid Games. This is a separate USB package for Doom II. Copy over your WAD, connect a controller and launch it from the printer’s screen.
+> **FluidU1 1.3.8 · Compatibility check**  
+> The v0.1.0-lab ZIP matches the 1.3.8 Games profile. We compared the manifest and every file listed in the firmware’s checksum table. Keep the WAD beside fluid-game.json. Earlier gameplay results were measured on previous builds. We have not run this package on a printer with 1.3.8 yet.
 
-**[Download Doom II for Fluid U1](https://github.com/AlphaStudioDE/Doom-2-Fluid-U1/releases/tag/v0.1.0-lab)**
+Once the first Doom was running on the U1, I wanted the sequel to have its own place in FluidU1 Games. This is a separate USB package for Doom II. Copy over your WAD, connect a controller and launch it from the printer’s screen.
+
+**[Download Doom II for FluidU1](https://github.com/AlphaStudioDE/Doom-2-Fluid-U1/releases/tag/v0.1.0-lab)**
 
 **[USB package · v0.1.0-lab](https://github.com/AlphaStudioDE/Doom-2-Fluid-U1/releases/download/v0.1.0-lab/Doom-2-Fluid-U1-v0.1.0-lab.zip)** · [Verify the download and check compatibility](LAUNCH-CHECK.md)
 
-## Using the portable Fluid Games launcher
+## Using the portable FluidU1 Games launcher
 
-On a compatible development build, open **Fluid Labs → Games → Add game**, select **Doom-II**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
+On a build with the Games adapter, open **FluidU1 Labs → Games → Add game**, select **Doom-II**, then choose **Use this folder**. Play from USB with the drive connected or choose **Copy to printer** with at least 1 GiB free beyond the package size. Copying will stop if a local installation already exists.
 
-Place doom2.wad or DOOM2.WAD next to the manifest. Keep the original `fluid-game.json` and runtime files together. If the folder is missing from Games, check that your Fluid build includes the matching **v0.1.0-lab** profile. Editing the manifest or mixing files from different releases can prevent launch.
+Place doom2.wad or DOOM2.WAD next to the manifest. Keep the original `fluid-game.json` and runtime files together. If the folder is missing from Games, check that your FluidU1 build includes the matching **v0.1.0-lab** profile. Editing the manifest or mixing files from different releases can prevent launch.
 
-**Tested on a Snapmaker U1** — Freedoom Phase 2 supplied the test data. The retail WAD still needs a separate check. We launched the adapter directly from internal test storage with sound muted and verified Fluid returned after a timed stop. USB selection from the touchscreen and normal controller exit remain to be checked on the integrated build.
+**Tested on a Snapmaker U1** — Freedoom Phase 2 supplied the test data. The retail WAD still needs a separate check. We launched the adapter directly from internal test storage with sound muted and verified FluidU1 returned after a timed stop. USB selection from the touchscreen and normal controller exit remain to be checked on the integrated build.
 
 ## Play from a USB drive
 
 1. Extract the ZIP and copy the **`Doom-II`** folder to the root of your flash drive.
 2. Copy **`doom2.wad`** from your copy of Doom II into that folder, next to `fluid-game.json`.
-3. Connect the drive and a USB controller to the printer. With the printer idle, open **Fluid Labs → Games → Add game**, select **Doom-II**, choose **Use this folder**, then **Play from USB**.
-4. Open **Doom II** from Games. Hold **Start + L1 + R1** for about a second to return to Fluid.
+3. Connect the drive and a USB controller to the printer. With the printer idle, open **FluidU1 Labs → Games → Add game**, select **Doom-II**, choose **Use this folder**, then **Play from USB**.
+4. Open **Doom II** from Games. Hold **Start + L1 + R1** for about a second to return to FluidU1.
 
-You need a [Fluid U1](https://github.com/jarczakpawel/fluid-u1) build with **portable USB Games support** and the **Mali runtime**. The launcher also checks that the printer is idle and that **Root Access** is enabled. Keep the flash drive connected while playing. The download contains the ARM64 player and PrBoom core. You supply the game data.
+You need a [FluidU1](https://github.com/jarczakpawel/fluid-u1) build with **portable USB Games support** and the **Mali runtime**. The launcher also checks that the printer is idle and that **Root Access** is enabled. Keep the flash drive connected while playing. The download contains the ARM64 player and PrBoom core. You supply the game data.
 
 ## Find the game data
 
@@ -64,10 +67,10 @@ I ran this hardware test with [Freedoom Phase 2](https://freedoom.github.io/abou
 | --- | ---: | ---: | ---: |
 | Freedoom Phase 2 v0.13.0 | **44.94 FPS** | 3.3% | **9.8%** |
 
-The test ran an automatic gameplay demo for about 20 seconds and recorded 898 frames written to the LCD. CPU is the average across all four cores, sampled for about nine seconds during gameplay with USB audio muted. The 320 × 200 game image is shown in 4:3 on the 480 × 320 LCD. Fluid returned after the session.
+The test ran an automatic gameplay demo for about 20 seconds and recorded 898 frames written to the LCD. CPU is the average across all four cores, sampled for about nine seconds during gameplay with USB audio muted. The 320 × 200 game image is shown in 4:3 on the 480 × 320 LCD. FluidU1 returned after the session.
 
 — Damian Borkowski
 
-Thanks to Paweł Jarczak and the Fluid U1 team, the [PrBoom contributors](https://github.com/libretro/libretro-prboom/tree/ab781e69a8bdb1e8b086df960b09a786f69850f1) and id Software. Freedoom screenshots credit the [Freedoom contributors](FREEDOOM-LICENSE.txt).
+Thanks to Paweł Jarczak and the FluidU1 team, the [PrBoom contributors](https://github.com/libretro/libretro-prboom/tree/ab781e69a8bdb1e8b086df960b09a786f69850f1) and id Software. Freedoom screenshots credit the [Freedoom contributors](FREEDOOM-LICENSE.txt).
 
-[PrBoom source and build notes](BUILD-PRBOOM.md) · [Doom 1 Fluid U1](https://github.com/AlphaStudioDE/Doom-1-Fluid-U1) · [Doom 3 Fluid U1](https://github.com/AlphaStudioDE/Doom-3-Fluid-U1)
+[PrBoom source and build notes](BUILD-PRBOOM.md) · [Doom 1 FluidU1](https://github.com/AlphaStudioDE/Doom-1-Fluid-U1) · [Doom 3 FluidU1](https://github.com/AlphaStudioDE/Doom-3-Fluid-U1)
